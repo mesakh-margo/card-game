@@ -1,0 +1,83 @@
+html, body {
+    user-select: none;
+    margin: 0;
+    padding: 0;
+    background-image: url('images/table.jpg');
+    background-size: cover;
+    color: white;
+    font-family: monospace;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: auto auto 0;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+
+.card {
+    border: 1px dashed white;
+    width: 80px;
+    height: 112px;
+}
+
+img {
+    width: 100%;
+}
+
+h1 {
+    margin: 0 auto 20px;
+}
+
+h2 {
+    margin: 5px auto;
+}
+
+.remaining {
+    position: absolute;
+    top: 0px;
+    left: 120px;
+}
+
+button {
+    background-color: #FFF100;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(.98);
+}
+
+button[id="draw-cards"] {
+    margin: auto auto 40px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
